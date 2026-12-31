@@ -1,0 +1,17 @@
+{
+  "packageName": "mundo.neralu",
+  "versionCode": 25,
+  "versionName": "1.25",
+  "minRequiredVersionCode": 1,
+  "mandatory": false,
+  "apkUrl": "https://naro-equals.github.io/neralu-l-web/downloads/Neralu-L-v1.25-release.apk",
+  "latestApkUrl": "https://naro-equals.github.io/neralu-l-web/downloads/Neralu-L-latest.apk",
+  "releaseApkUrl": "https://github.com/Naro-Equals/neralu-l-web/releases/download/v1.25/Neralu-L-v1.25-release.apk",
+  "webUrl": "https://naro-equals.github.io/neralu-l-web/",
+  "sha256": "adabd134a6dd767d8ceb4f7b29db39d39a46b600a1087c101af371daf10d996f",
+  "apkSizeBytes": 5245861,
+  "publishedAt": "2026-12-25T20:05:23Z",
+  "updateTitle": "Neralu L v1.25 disponible",
+  "changelogEs": "Barras deslizables continuas (sin S/M/L/XL) para tamaño de íconos, reloj, dock, cajón, insignias y carpetas; Laboratorio Experimental directo en Ajustes Pro con HUD FPS/RAM y funciones ocultas; deslizar con Isla Dinámica muestra notificaciones y solo al tocar la isla se abre.",
+  "changelogEn": "120 Hz performance tuning, PC-free self-healing gestures, and verified OTA auto-updates."
+}
